@@ -200,7 +200,7 @@ O módulo deverá contemplar:
 | UX/UI | Protótipos Web e Mobile |
 | Front-End | Web do Estudante |
 | Mobile | Aplicação Mobile |
-| Back-End | API Gateway, API Autenticação, API Estudante, API Instituição, API Chatbot e Swagger |
+| Back-End | API Estudante e Swagger |
 | Banco de Dados | Estrutura necessária ao módulo |
 | Integração | Web, Mobile e APIs |
 | Testes | Testes de endpoints e integração |
